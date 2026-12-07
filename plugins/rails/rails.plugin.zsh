@@ -7,6 +7,10 @@ function _rails_command () {
   elif [ -e "script/rails" ]; then
     ruby script/rails "$@"
   elif [ -e "script/server" ]; then
+    if (( $# == 0 )); then
+      print -u2 "rails: missing script name under script/"
+      return 1
+    fi
     ruby "script/$1" "${@:2}"
   else
     command rails "$@"
