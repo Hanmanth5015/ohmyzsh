@@ -138,8 +138,8 @@
     }
   ],
   "tracked_repository_state": {
-    "before": " M plugins/man/README.md\n M plugins/man/man.plugin.zsh\n?? work/\n",
-    "after": " M plugins/man/README.md\n M plugins/man/man.plugin.zsh\n?? work/\n",
+    "before": "",
+    "after": "",
     "unchanged_during_check_run": true
   },
   "overall_pass": true
