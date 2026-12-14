@@ -151,5 +151,5 @@ alias ssp='ruby script/spec'
 alias sstat='thin --stats "/thin/stats" start'
 
 function remote_console() {
-  /usr/bin/env ssh "$1" "( cd '$2' && ruby script/console production )"
+  /usr/bin/env ssh $1 "( cd $2 && ruby script/console production )"
 }
